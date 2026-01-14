@@ -1,0 +1,197 @@
+MariaDB [(none)]> source C:/Users/User/Desktop/lab4/lab4_crud.sql;
+Database changed
+Query OK, 0 rows affected (0.014 sec)
+
+Query OK, 0 rows affected (0.006 sec)
+
+Query OK, 0 rows affected (0.006 sec)
+
+Query OK, 0 rows affected (0.007 sec)
+
+Query OK, 0 rows affected (0.008 sec)
+
+Query OK, 0 rows affected (0.061 sec)
+
+Query OK, 0 rows affected (0.035 sec)
+
+Query OK, 0 rows affected (0.039 sec)
+
+Query OK, 0 rows affected (0.013 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+Query OK, 0 rows affected (0.013 sec)
+Records: 0  Duplicates: 0  Warnings: 0
+
+Query OK, 3 rows affected (0.002 sec)
+Records: 3  Duplicates: 0  Warnings: 0
+
+Query OK, 3 rows affected (0.003 sec)
+Records: 3  Duplicates: 0  Warnings: 0
+
+Query OK, 3 rows affected (0.004 sec)
+Records: 3  Duplicates: 0  Warnings: 0
+
+Query OK, 3 rows affected (0.002 sec)
+Records: 3  Duplicates: 0  Warnings: 0
+
++----+--------------+
+| id | nom          |
++----+--------------+
+|  1 | Victor Hugo  |
+|  2 | Albert Camus |
+|  3 | J.K. Rowling |
++----+--------------+
+3 rows in set (0.002 sec)
+
++----+---------------------------------------+------------+-----------+
+| id | titre                                 | disponible | auteur_id |
++----+---------------------------------------+------------+-----------+
+|  1 | Les Misérables                       |          1 |         1 |
+|  2 | L'Étranger                           |          1 |         2 |
+|  3 | Harry Potter à l'école des sorciers |          0 |         3 |
++----+---------------------------------------+------------+-----------+
+3 rows in set (0.000 sec)
+
++----+--------------+-------------------+
+| id | nom          | email             |
++----+--------------+-------------------+
+|  1 | Alice Dupont | alice@example.com |
+|  2 | Bob Martin   | bob@example.com   |
+|  3 | Clara Petit  | clara@example.com |
++----+--------------+-------------------+
+3 rows in set (0.001 sec)
+
++------------+-----------+------------+------------+
+| ouvrage_id | abonne_id | date_debut | date_fin   |
++------------+-----------+------------+------------+
+|          3 |         2 | 2026-01-12 | NULL       |
+|          2 |         3 | 2026-01-08 | 2026-01-15 |
+|          1 |         1 | 2026-01-10 | 2026-01-20 |
++------------+-----------+------------+------------+
+3 rows in set (0.001 sec)
+
+Query OK, 1 row affected (0.001 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.001 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
+Query OK, 1 row affected (0.001 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+
++----+--------------+
+| id | nom          |
++----+--------------+
+|  1 | Victor Hugo  |
+|  2 | Albert Camus |
+|  3 | J.K. Rowling |
++----+--------------+
+3 rows in set (0.000 sec)
+
++----+---------------------------------------+------------+-----------+
+| id | titre                                 | disponible | auteur_id |
++----+---------------------------------------+------------+-----------+
+|  1 | Les Misérables                       |          0 |         1 |
+|  2 | L'Étranger                           |          1 |         2 |
+|  3 | Harry Potter à l'école des sorciers |          0 |         3 |
++----+---------------------------------------+------------+-----------+
+3 rows in set (0.001 sec)
+
++----+--------------+-----------------------+
+| id | nom          | email                 |
++----+--------------+-----------------------+
+|  1 | Alice Dupont | alice.new@example.com |
+|  2 | Bob Martin   | bob@example.com       |
+|  3 | Clara Petit  | clara@example.com     |
++----+--------------+-----------------------+
+3 rows in set (0.000 sec)
+
++------------+-----------+------------+------------+
+| ouvrage_id | abonne_id | date_debut | date_fin   |
++------------+-----------+------------+------------+
+|          3 |         2 | 2026-01-12 | NULL       |
+|          2 |         3 | 2026-01-08 | 2026-01-14 |
+|          1 |         1 | 2026-01-10 | 2026-01-20 |
++------------+-----------+------------+------------+
+3 rows in set (0.000 sec)
+
+
++----+--------------+
+| id | nom          |
++----+--------------+
+|  1 | Victor Hugo  |
+|  2 | Albert Camus |
+|  3 | J.K. Rowling |
++----+--------------+
+3 rows in set (0.000 sec)
+
++----+---------------------------------------+------------+-----------+
+| id | titre                                 | disponible | auteur_id |
++----+---------------------------------------+------------+-----------+
+|  1 | Les Misérables                       |          0 |         1 |
+|  2 | L'Étranger                           |          1 |         2 |
+|  3 | Harry Potter à l'école des sorciers |          0 |         3 |
++----+---------------------------------------+------------+-----------+
+3 rows in set (0.000 sec)
+
++----+--------------+-----------------------+
+| id | nom          | email                 |
++----+--------------+-----------------------+
+|  1 | Alice Dupont | alice.new@example.com |
+|  2 | Bob Martin   | bob@example.com       |
++----+--------------+-----------------------+
+2 rows in set (0.001 sec)
+
++------------+-----------+------------+------------+
+| ouvrage_id | abonne_id | date_debut | date_fin   |
++------------+-----------+------------+------------+
+|          3 |         2 | 2026-01-12 | NULL       |
+|          1 |         1 | 2026-01-10 | 2026-01-20 |
++------------+-----------+------------+------------+
+2 rows in set (0.000 sec)
+
+Query OK, 0 rows affected (0.000 sec)
+
+Query OK, 1 row affected (0.000 sec)
+
+Query OK, 1 row affected (0.000 sec)
+
+Query OK, 0 rows affected (0.001 sec)
+
++----+--------------+
+| id | nom          |
++----+--------------+
+|  1 | Victor Hugo  |
+|  2 | Albert Camus |
+|  3 | J.K. Rowling |
++----+--------------+
+3 rows in set (0.000 sec)
+
++----+---------------------------------------+------------+-----------+
+| id | titre                                 | disponible | auteur_id |
++----+---------------------------------------+------------+-----------+
+|  1 | Les Misérables                       |          0 |         1 |
+|  2 | L'Étranger                           |          1 |         2 |
+|  3 | Harry Potter à l'école des sorciers |          0 |         3 |
++----+---------------------------------------+------------+-----------+
+3 rows in set (0.000 sec)
+
++----+--------------+-----------------------+
+| id | nom          | email                 |
++----+--------------+-----------------------+
+|  1 | Alice Dupont | alice.new@example.com |
+|  2 | Bob Martin   | bob@example.com       |
+|  4 | Samir        | samir@mail.com        |
++----+--------------+-----------------------+
+3 rows in set (0.000 sec)
+
++------------+-----------+------------+------------+
+| ouvrage_id | abonne_id | date_debut | date_fin   |
++------------+-----------+------------+------------+
+|          3 |         2 | 2026-01-12 | NULL       |
+|          3 |         4 | 2026-01-14 | NULL       |
+|          1 |         1 | 2026-01-10 | 2026-01-20 |
++------------+-----------+------------+------------+
+3 rows in set (0.001 sec)
+
+MariaDB [bibliotheque]> exit
